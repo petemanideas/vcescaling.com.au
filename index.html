@@ -300,6 +300,39 @@
   @media (prefers-reduced-motion: reduce) {
     .shift, .dot, .flag { transition: none; }
   }
+
+  /* ==========================================================
+     GUIDE PROMO (Gumroad product box)
+     ========================================================== */
+  .guide-promo {
+    margin: 2rem 0 0;
+    padding: 1.25rem 1.4rem 1.4rem;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 5px solid #f5b731;
+    border-radius: 10px;
+  }
+  .guide-promo .eyebrow {
+    margin: 0 0 0.3rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .guide-promo h2 { margin: 0 0 0.5rem; font-size: 1.3rem; }
+  .guide-promo p { color: var(--ink-soft); }
+  .guide-promo .buy {
+    display: inline-block;
+    padding: 0.65rem 1.3rem;
+    background: #f5b731;
+    color: #1c2b3a;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 6px;
+  }
+  .guide-promo .buy:hover,
+  .guide-promo .buy:focus-visible { background: #e3a51f; }
 </style>
 </head>
 <body>
@@ -346,6 +379,14 @@
       <span><i class="swatch scaled" id="swatchScaled"></i>Estimated scaled score</span>
     </p>
   </section>
+
+  <!-- GUIDE PROMO: links to the Gumroad results day guide -->
+  <aside class="guide-promo" aria-label="VCE results day guide">
+    <p class="eyebrow">VCE Results Day Guide</p>
+    <h2>Got your ATAR? Here's what to do next.</h2>
+    <p>A plain-English guide to selection ranks, change of preference and offer rounds, with a printable results day checklist. Instant PDF download.</p>
+    <a class="buy" href="https://musicusingtech.gumroad.com/l/vce-atar-guide" target="_blank" rel="noopener">Get the guide &ndash; A$12</a>
+  </aside>
 
   <!-- 4. EXPLANATION -->
   <section>
