@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VCE Maths Scaling Calculator 2025 – General, Methods & Specialist</title>
-<meta name="description" content="Free VCE maths scaling calculator. See how your raw study score in General Mathematics, Mathematical Methods or Specialist Mathematics scales, using VTAC's 2025 Scaling Report.">
+<title>VCE Maths Scaling Calculator 2026 – General, Methods & Specialist</title>
+<meta name="description" content="Free VCE maths scaling calculator. See how your raw study score in General Mathematics, Mathematical Methods or Specialist Mathematics scales, using VTAC's 2026 Scaling Report.">
 <link rel="canonical" href="https://vcescaling.com.au/">
 <meta property="og:title" content="VCE Maths Scaling Calculator">
 <meta property="og:description" content="See how your raw study score scales for General, Methods and Specialist Maths.">
@@ -394,7 +394,7 @@
     <p><strong>Your study score is a rank, not a mark.</strong> It isn't 35 out of 50 like a test result. It shows where you finished compared with everyone in Victoria who took that subject. Study scores are set so the average is about 30, and only around 9% of students score 40 or more.</p>
     <p><strong>Scaling makes different subjects fair to compare.</strong> Before working out ATARs, VTAC (the Victorian Tertiary Admissions Centre) adjusts every study score. It looks at how strong each subject's students are across all their other subjects. If a subject's students tend to do very well everywhere, finishing in the middle of that group is harder, so the score is scaled up. If a subject has a broader mix of students, the score may be scaled down slightly.</p>
     <p><strong>Why maths subjects move the way they do.</strong> Specialist Mathematics and Mathematical Methods are mostly taken by students who are strong across the board, so they scale up. General Mathematics (which replaced Further Mathematics) is taken by a much wider range of students, so it scales down a little in the middle of the range.</p>
-    <p><strong>This isn't a reason to change subjects in a panic.</strong> A high score in a subject you're good at is usually worth more than a low score in one that scales well. In 2025, a 45 in General Mathematics scaled to 44, while a 30 in Methods scaled to 35. Choose the maths that suits you, and use this tool so there are no surprises when your ATAR arrives.</p>
+    <p><strong>This isn't a reason to change subjects in a panic.</strong> A high score in a subject you're good at is usually worth more than a low score in one that scales well. In 2026, a 45 in General Mathematics scaled to 44, while a 30 in Methods scaled to 35. Choose the maths that suits you, and use this tool so there are no surprises when your ATAR arrives.</p>
   </section>
 
   <!-- 5. COMPARISON TABLE -->
@@ -428,7 +428,7 @@
   <footer>
     <!-- About the author: edit this line if your role changes -->
     <p class="author">Built by a VCE General Mathematics teacher in Victoria, to help students understand how their scores are scaled.</p>
-    <p>Based on VTAC's <a href="https://vtac.edu.au/files/pdf/reports/scaling-report-25.pdf" rel="noopener">2025 Scaling Report</a> (published 11 December 2025).</p>
+    <p>Based on VTAC's <a href="https://vtac.edu.au/files/pdf/reports/scaling-report-26.pdf" rel="noopener">2026 Scaling Report</a> (published 10 December 2026).</p>
     <p>Results are estimates only and are not official. VTAC publishes scaled scores at 20, 25, 30, 35, 40, 45 and 50; scores in between are estimated, and scaling changes every year. This site is not affiliated with VTAC or VCAA.</p>
     <p>More free tools:</p>
     <ul class="other-sites">
@@ -451,10 +451,10 @@
            20, 25, 30, 35, 40, 45 and 50 (in that order).
 
    To add another subject (e.g. Foundation Mathematics), copy one
-   block and change the name and numbers. Foundation 2025 values:
-   [12, 16, 20, 26, 32, 40, 50]
+   block and change the name and numbers. Foundation 2026 values:
+   [12, 16, 20, 25, 32, 39, 50]
    ============================================================== */
-const REPORT_YEAR = 2025;
+const REPORT_YEAR = 2026;
 
 const RAW_POINTS = [20, 25, 30, 35, 40, 45, 50];
 
@@ -469,13 +469,13 @@ const SUBJECTS = [
     id: "methods",
     name: "Mathematical Methods",
     label: "Mathematical Methods",
-    points: [21, 28, 35, 41, 46, 49, 51]
+    points: [21, 28, 35, 41, 45, 49, 51]
   },
   {
     id: "specialist",
     name: "Specialist Mathematics",
     label: "Specialist Mathematics",
-    points: [29, 36, 43, 48, 51, 54, 55]
+    points: [28, 36, 42, 47, 51, 54, 55]
   }
 ];
 
